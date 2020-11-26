@@ -1,16 +1,16 @@
 ## [🏡 Home](https://github.com/Vuurvos1/frontend-applications/wiki)
 
-### Topics
+## Topics
 
-#### Framework
+### Framework
 
 - [🔗 Svelte](https://github.com/Vuurvos1/frontend-applications/wiki/Svelte)
-- [D3 in Svelte](https://github.com/Vuurvos1/frontend-applications/wiki/SvelteD3)
+- [📉 D3 in Svelte](https://github.com/Vuurvos1/frontend-applications/wiki/SvelteD3)
 
-#### My own Framework
+- [🗑 Local Storage](https://github.com/Vuurvos1/frontend-applications/wiki/LocalStorage)
+
+- [🔍 Framework Discussion](https://github.com/Vuurvos1/frontend-applications/wiki/FrameworkDiscussion)
+
+### My own Framework
 
 - [🦝 Racoon JS](https://github.com/Vuurvos1/frontend-applications/wiki/RacoonJS)
-
-### Logbook
-
-- [📔 Logbook](https://github.com/Vuurvos1/frontend-applications/wiki/Logbook)
